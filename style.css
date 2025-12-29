@@ -1,0 +1,277 @@
+/* Basic Reset and Font Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: #EDE5DC;
+    color: #5a5a5a;
+    min-height: 100vh;
+}
+
+/* Header Styling */
+.app-header {
+    background: transparent;
+    padding: 40px 40px 0 40px;
+    text-align: center;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.app-header h1 {
+    background: #FFFFFF;
+    color: #2d2d2d;
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: -0.3px;
+    margin: 0;
+    padding: 20px 30px;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.app-header h1 span {
+    font-weight: 700;
+}
+
+/* Main Layout Containers */
+.app-container {
+    display: flex;
+    padding: 30px 40px 40px 40px;
+    gap: 30px;
+    min-height: calc(100vh - 120px);
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.controls {
+    width: 340px;
+    padding: 40px 35px;
+    background: #F5F0EB;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    align-self: flex-start;
+}
+
+.canvas-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: #F5F0EB;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+#drawingCanvas {
+    max-width: 100%;
+    max-height: 100%;
+    border: none;
+    background-color: #FDFCFB;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Styling for Controls */
+h2 {
+    text-align: left;
+    margin-bottom: 35px;
+    color: #6B5C52;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: -0.3px;
+}
+
+.control-group {
+    margin-bottom: 26px;
+}
+
+.control-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #6B5C52;
+    letter-spacing: 0;
+}
+
+.control-group input[type="number"],
+.control-group input[type="file"] {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #D4C7BA;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    background: #FDFCFB;
+    color: #5a5a5a;
+}
+
+.control-group input[type="number"]:focus,
+.control-group input[type="file"]:focus {
+    outline: none;
+    border-color: #B8A599;
+    background: #fff;
+}
+
+.control-group input[type="number"]:hover {
+    border-color: #B8A599;
+}
+
+.control-group input[type="file"] {
+    cursor: pointer;
+    padding: 10px;
+}
+
+.control-group input[type="file"]::file-selector-button {
+    padding: 7px 16px;
+    border: none;
+    background: #E8DED3;
+    color: #6B5C52;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 400;
+    margin-right: 10px;
+    transition: background 0.2s ease;
+    font-size: 13px;
+}
+
+.control-group input[type="file"]::file-selector-button:hover {
+    background: #DFD0C0;
+}
+
+.control-group input[type="color"] {
+    width: 100%;
+    height: 44px;
+    border: 1px solid #D4C7BA;
+    padding: 4px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #FDFCFB;
+}
+
+.control-group input[type="color"]:hover {
+    border-color: #B8A599;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    transition: none;
+}
+
+.checkbox-group:hover {
+    background: transparent;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+    cursor: pointer;
+    accent-color: #8B7968;
+}
+
+.checkbox-group label {
+    margin: 0;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: 0;
+    color: #6B5C52;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 400;
+    background: #E8DED3;
+    color: #6B5C52;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: none;
+    letter-spacing: 0;
+    box-shadow: none;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #DFD0C0;
+    transform: none;
+    box-shadow: none;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Range Slider Styling */
+.control-group input[type="range"] {
+    width: 100%;
+    height: 6px;
+    background: #D4C7BA;
+    border-radius: 5px;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.control-group input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    background: #8B7968;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.control-group input[type="range"]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #8B7968;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.control-group input[type="range"]::-webkit-slider-runnable-track {
+    background: #D4C7BA;
+    border-radius: 5px;
+    height: 6px;
+}
+
+.control-group input[type="range"]::-moz-range-track {
+    background: #D4C7BA;
+    border-radius: 5px;
+    height: 6px;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 768px) {
+    .app-container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+    .controls {
+        width: 100%;
+    }
+    .canvas-container {
+        padding: 20px;
+    }
+}
